@@ -3,179 +3,270 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SkillSwap BD | Learn by Sharing</title>
+    <title>SkillSwap BD | Learn One Skill by Teaching Another Skill</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- ১. নেভিগেশন বার (কাস্টম লোগোসহ) -->
+    <!-- Navigation Header -->
     <header>
         <nav class="navbar">
-            <a href="#home" class="logo-box">
-                <!-- কাস্টম SVG লোগো -->
-                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="40" height="40" rx="10" fill="url(#logoGrad)"/>
-                    <path d="M13 15H27M27 15L23 11M27 15L23 19" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M27 25H13M13 25L17 21M13 25L17 29" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <defs>
-                        <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#4F46E5"/>
-                            <stop offset="1" stop-color="#0EA5E9"/>
-                        </linearGradient>
-                    </defs>
-                </svg>
-                <span class="logo-text">SkillSwap <span>BD</span></span>
+            <a href="#home" class="brand-logo">
+                <img src="logo.png" alt="SkillSwap BD Logo">
+                <div class="brand-text">
+                    <span class="brand-title">SkillSwap <span class="bd-pill">BD</span></span>
+                    <span class="brand-tagline">Learn One Skill by Teaching Another</span>
+                </div>
             </a>
 
-            <ul class="nav-links">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#skills">Explore Skills</a></li>
-                <li><a href="#add-skill">Add Skills</a></li>
-                <li><a href="#matches">Matches</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="#add-skill">Add Your Skills</a></li>
+                <li><a href="#matches">Skill Matching</a></li>
+                <li><a href="#about">About Us</a></li>
             </ul>
-            <a href="#add-skill" class="nav-btn">Get Started</a>
+
+            <a href="#add-skill" class="nav-cta">Start Swapping</a>
         </nav>
     </header>
 
-    <!-- ২. হিরো ব্যানার সেকশন (বামে লেখা + ডানে ব্যানার ছবি) -->
+    <!-- 6.1 Home Page (Matching Section 1, 2, 3 & 5) -->
     <section id="home" class="hero">
         <div class="hero-container">
-            <!-- বাম পাশের লেখা -->
             <div class="hero-content">
-                <span class="badge">STUDENT SKILL EXCHANGE PLATFORM</span>
-                <h1>Learn One Skill<br>by <span>Teaching Another.</span></h1>
-                <p>Share what you know, learn what you love. Connect with fellow students and exchange skills without mandatory course fees.</p>
-                <div class="hero-buttons">
-                    <a href="#add-skill" class="primary-btn">Find a Partner</a>
-                    <a href="#skills" class="secondary-btn">Explore Skills</a>
+                <span class="top-badge">PEER-TO-PEER STUDENT SKILL EXCHANGE PLATFORM</span>
+                <h1>Learn One Skill<br>by <span>Teaching Another Skill.</span></h1>
+                <p>
+                    SkillSwap BD encourages skill sharing and peer-to-peer learning among students and beginners. Exchange knowledge through mutual cooperation instead of paying mandatory course fees.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#add-skill" class="btn-primary">Find a Learning Partner</a>
+                    <a href="#skills" class="btn-secondary">Explore Skills</a>
+                </div>
+
+                <div class="hero-highlights">
+                    <div class="highlight-box">
+                        <strong>Zero Course Fees</strong>
+                        <span>Knowledge Exchange</span>
+                    </div>
+                    <div class="highlight-box">
+                        <strong>Smart JS Matching</strong>
+                        <span>Complementary Interests</span>
+                    </div>
+                    <div class="highlight-box">
+                        <strong>Peer Cooperation</strong>
+                        <span>Students &amp; Beginners</span>
+                    </div>
                 </div>
             </div>
 
-            <!-- ডান পাশের ব্যানার ছবি -->
-            <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Students learning and sharing skills together">
-                <div class="floating-card">
-                    <span>🤝</span>
-                    <div>
-                        <strong>Peer-to-Peer Learning</strong>
-                        <small>Exchange Skills Free</small>
+            <!-- Section 1 & 5 Live Example Card -->
+            <div class="hero-visual">
+                <div class="example-card">
+                    <div class="example-header">
+                        <img src="logo.png" alt="SkillSwap BD Emblem">
+                        <div>
+                            <h4>How Mutual Skill Exchange Works</h4>
+                            <span>Complementary Teaching &amp; Learning</span>
+                        </div>
+                    </div>
+
+                    <div class="student-box purple-border">
+                        <span class="student-tag purple-tag">Student A</span>
+                        <p>Can teach <strong>HTML and CSS</strong>, wants to improve <strong>English</strong>.</p>
+                    </div>
+
+                    <div class="swap-arrow">⇅ Mutual Skill Exchange ⇅</div>
+
+                    <div class="student-box blue-border">
+                        <span class="student-tag blue-tag">Student B</span>
+                        <p>Speaks <strong>English</strong> well, wants to learn <strong>Web Development</strong>.</p>
+                    </div>
+
+                    <div class="match-banner">
+                        ✓ Identified as a Potential Skill Exchange Match
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ৩. স্কিল লিস্ট (Explore Skills) -->
-    <section id="skills" class="section">
-        <div class="section-heading">
+    <!-- 6.2 Explore Skills & Section 7 Skill Searching -->
+    <section id="skills" class="section bg-soft">
+        <div class="section-header">
+            <span class="section-tag">SKILL DIRECTORY</span>
             <h2>Explore Popular Skills</h2>
-            <p>Discover skills shared by students.</p>
+            <p>Search available skills or click any skill card to select what you want to learn.</p>
         </div>
 
-        <div class="skill-grid">
-            <div class="skill-card">
-                <div class="icon">💻</div>
+        <!-- Skill Search Bar (Section 7) -->
+        <div class="search-wrapper">
+            <input type="text" id="skillSearchInput" placeholder="🔍 Search skills (e.g., Web Development, English, Graphic Design, Python)...">
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+            <div class="skill-card" data-skill="Web Development">
+                <div class="skill-icon">💻</div>
                 <h3>Web Development</h3>
-                <p>HTML5, CSS3 & JavaScript</p>
+                <p>HTML5, CSS3, JavaScript &amp; Responsive Web Design</p>
+                <span class="select-skill-link">Click to learn this skill →</span>
             </div>
-            <div class="skill-card">
-                <div class="icon">🌐</div>
+
+            <div class="skill-card" data-skill="English">
+                <div class="skill-icon">🌐</div>
                 <h3>English</h3>
-                <p>Spoken English & Communication</p>
+                <p>Spoken English, Fluency, Presentation &amp; Communication</p>
+                <span class="select-skill-link">Click to learn this skill →</span>
             </div>
-            <div class="skill-card">
-                <div class="icon">🎨</div>
+
+            <div class="skill-card" data-skill="Graphic Design">
+                <div class="skill-icon">🎨</div>
                 <h3>Graphic Design</h3>
-                <p>Poster Design, Canva & UI</p>
+                <p>Creative Design, Social Media Graphics &amp; Visual Editing</p>
+                <span class="select-skill-link">Click to learn this skill →</span>
             </div>
-            <div class="skill-card">
-                <div class="icon">🎬</div>
+
+            <div class="skill-card" data-skill="Video Editing">
+                <div class="skill-icon">🎬</div>
                 <h3>Video Editing</h3>
-                <p>Content Creation & Editing</p>
+                <p>Video Production, Cuts, Transitions &amp; Content Creation</p>
+                <span class="select-skill-link">Click to learn this skill →</span>
             </div>
-            <div class="skill-card">
-                <div class="icon">💡</div>
+
+            <div class="skill-card" data-skill="Programming">
+                <div class="skill-icon">💡</div>
                 <h3>Programming</h3>
-                <p>C, C++ & Python Basics</p>
+                <p>Python, C Programming &amp; Problem Solving Fundamentals</p>
+                <span class="select-skill-link">Click to learn this skill →</span>
             </div>
-            <div class="skill-card">
-                <div class="icon">📊</div>
+
+            <div class="skill-card" data-skill="Mathematics">
+                <div class="skill-icon">📊</div>
                 <h3>Mathematics</h3>
-                <p>Calculus & Statistics</p>
+                <p>Basic Mathematics, Calculus, Algebra &amp; Statistics</p>
+                <span class="select-skill-link">Click to learn this skill →</span>
             </div>
         </div>
     </section>
 
-    <!-- ৪. স্কিল ইনপুট ফর্ম (Add Your Skills) -->
+    <!-- 6.3 Add Your Skills -->
     <section id="add-skill" class="section">
-        <div class="form-box">
-            <div class="section-heading">
+        <div class="form-card">
+            <div class="section-header">
+                <span class="section-tag">SHARE YOUR INTERESTS</span>
                 <h2>Add Your Skills</h2>
-                <p>Tell us what you can teach and what you want to learn.</p>
+                <p>Enter your name, the skills you can teach, and the skills you want to learn.</p>
             </div>
 
-            <form action="#matches">
-                <label>Your Name</label>
-                <input type="text" placeholder="Enter your name" required>
+            <form id="skillForm" class="skill-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="userName">Your Name *</label>
+                        <input type="text" id="userName" placeholder="Enter your full name" required>
+                    </div>
 
-                <label>Skill You Can Teach</label>
-                <input type="text" placeholder="Example: HTML, CSS" required>
+                    <div class="form-group">
+                        <label for="userDept">Department / Role</label>
+                        <input type="text" id="userDept" placeholder="e.g., CSE Student, WUB">
+                    </div>
+                </div>
 
-                <label>Skill You Want to Learn</label>
-                <input type="text" placeholder="Example: English" required>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="teachSkill">Skill You Can Teach *</label>
+                        <input type="text" id="teachSkill" placeholder="e.g., HTML, CSS" required>
+                    </div>
 
-                <button type="submit" class="primary-btn full-btn">Find Matching Partner</button>
+                    <div class="form-group">
+                        <label for="learnSkill">Skill You Want to Learn *</label>
+                        <input type="text" id="learnSkill" placeholder="e.g., English" required>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Find Skill Exchange Matches</button>
+                    <button type="button" id="showAllBtn" class="btn-secondary">Show All Students</button>
+                </div>
             </form>
         </div>
     </section>
 
-    <!-- ৫. স্যাম্পল ম্যাচিং রেজাল্ট -->
-    <section id="matches" class="section">
-        <div class="section-heading">
-            <h2>Potential Learning Partners</h2>
-            <p>Sample students with complementary learning interests.</p>
+    <!-- 6.4 Skill Matching & 6.5 Learning Partner Request -->
+    <section id="matches" class="section bg-soft">
+        <div class="section-header">
+            <span class="section-tag">JAVASCRIPT SKILL MATCHING</span>
+            <h2 id="matchHeading">Available Learning Partners</h2>
+            <p id="matchSubheading">Explore students with complementary teaching and learning preferences.</p>
         </div>
 
-        <div class="match-grid">
-            <div class="match-card">
-                <span class="tag">✓ Mutual Match Demo</span>
-                <h3>Nusrat Jahan</h3>
-                <p><strong>Teaches:</strong> English Speaking</p>
-                <p><strong>Wants to Learn:</strong> HTML & CSS</p>
-                <a href="#add-skill" class="connect-btn">Connect Partner</a>
-            </div>
-
-            <div class="match-card">
-                <span class="tag">✓ Mutual Match Demo</span>
-                <h3>Tanvir Ahmed</h3>
-                <p><strong>Teaches:</strong> Web Development</p>
-                <p><strong>Wants to Learn:</strong> English</p>
-                <a href="#add-skill" class="connect-btn">Connect Partner</a>
-            </div>
-
-            <div class="match-card">
-                <span class="tag">✓ Skill Partner</span>
-                <h3>Sajid Hasan</h3>
-                <p><strong>Teaches:</strong> Graphic Design</p>
-                <p><strong>Wants to Learn:</strong> Python Basics</p>
-                <a href="#add-skill" class="connect-btn">Connect Partner</a>
-            </div>
+        <div id="matchResults" class="matches-grid">
+            <!-- JavaScript dynamically renders partner cards here -->
         </div>
     </section>
 
-    <!-- ৬. অ্যাবাউট সেকশন -->
+    <!-- 6.6 About Us -->
     <section id="about" class="section">
-        <div class="about-box">
-            <h2>About SkillSwap BD</h2>
-            <p>SkillSwap BD is a student-focused platform encouraging peer-to-peer learning through mutual skill exchange without financial barriers.</p>
+        <div class="about-container">
+            <span class="top-badge light-badge">ABOUT SKILLSWAP BD</span>
+            <h2>Collaborative Learning Through Mutual Skill Exchange</h2>
+            <p>
+                Many students want to learn new skills but face financial limitations or difficulties finding suitable learning partners. <strong>SkillSwap BD</strong> provides an organised, accessible platform where students and beginners can explore skills, share their learning interests, and support one another’s growth without mandatory course fees.
+            </p>
+
+            <div class="about-benefits">
+                <div class="benefit-pill">✔ Zero Financial Barrier</div>
+                <div class="benefit-pill">✔ Peer-to-Peer Knowledge Sharing</div>
+                <div class="benefit-pill">✔ Complementary Partner Matching</div>
+            </div>
         </div>
     </section>
 
-    <!-- ফুটার -->
+    <!-- Footer with World University of Bangladesh (WUB) -->
     <footer>
-        <p>© 2026 SkillSwap BD | World University of Bangladesh (WUB)</p>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="logo.png" alt="SkillSwap BD Logo">
+                <div>
+                    <h4>SkillSwap <span>BD</span></h4>
+                    <p>Learn One Skill by Teaching Another Skill.</p>
+                    <p class="wub-credit">🎓 Department of Computer Science &amp; Engineering • <strong>World University of Bangladesh (WUB)</strong></p>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#skills">Explore Skills</a>
+                <a href="#add-skill">Add Your Skills</a>
+                <a href="#matches">Matches</a>
+                <a href="#about">About Us</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 SkillSwap BD • Web Development Project | <strong>World University of Bangladesh (WUB)</strong></p>
+        </div>
     </footer>
 
+    <!-- 6.5 Interactive Learning Partner Request Modal -->
+    <div id="requestModal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="close-modal" id="closeModalBtn">&times;</button>
+            <div class="modal-icon">🤝</div>
+            <h3>Send Learning Partner Request</h3>
+            <p id="modalPartnerSummary">Connect to start your skill exchange journey.</p>
+
+            <form id="requestForm">
+                <label for="requestNote">Your Message to Partner</label>
+                <textarea id="requestNote" rows="3" required></textarea>
+                <button type="submit" class="btn-primary full-width">Confirm &amp; Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
